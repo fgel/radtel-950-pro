@@ -12,7 +12,7 @@ Version 1.59 · Build 061
 
 ## Video demo
 
-[Watch the live display, quick actions and radio model selection (MP4)](radtel-android-link-demo.mp4).
+[Download the video demo (MP4)](https://github.com/fgel/radtel-android-link-test/raw/refs/heads/main/radtel-android-link-demo.mp4). It shows the live display, quick actions and radio model selection.
 
 ## Screenshots
 
