@@ -10,6 +10,10 @@ Radtel Android Link is an independent Android companion app by FG Apps for radio
 
 Version 1.59 · Build 061
 
+## Video demo
+
+[Watch the live display, quick actions and radio model selection (MP4)](radtel-android-link-demo.mp4).
+
 ## Screenshots
 
 - [Live radio display and keypad](live-display.png)
