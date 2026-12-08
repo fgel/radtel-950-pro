@@ -4,7 +4,7 @@ Radtel Android Link is an independent Android companion app by FG Apps for radio
 
 ## Install
 
-1. Download [Radtel Android Link v1.59](Radtel-Android-Link-v1.59.apk) and open the APK on an ARM64 Android phone running Android 8 or later. You can install it over the previous test build.
+1. Download [Radtel Android Link v1.59](Radtel-Android-Link-v1.59.apk) and open the APK on an ARM64 Android phone running Android 8 or later.
 2. Enable Bluetooth on the radio, open the app and grant Nearby Devices access. If needed, choose the radio in Settings.
 3. Under Settings → General → Radio model, select your radio and save. For controls and optional MQTT sharing, open the in-app guide under Settings.
 
@@ -12,7 +12,7 @@ Version 1.59 · Build 061
 
 ## Screenshots
 
-- [Live radio display with blue key lighting](live-display.png)
+- [Live radio display and keypad](live-display.png)
 - [About the app](about-the-app.png)
 
 ## Credits
