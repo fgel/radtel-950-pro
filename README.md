@@ -1,14 +1,14 @@
 # Radtel Android Link — Private Test Build
 
-Radtel Android Link is an independent Android companion app by FG Apps for the Radtel RT-950 Pro running Ferrite.
+Radtel Android Link is an independent Android companion app by FG Apps for radios running compatible Ferrite firmware. The app has keypad layouts for the Radtel RT-950 Pro, Bajeton BJ-9000 and Radioddity Trivox. Bluetooth controls were tested on the RT-950 Pro.
 
 ## Install
 
-1. Download [Radtel Android Link v1.43](Radtel-Android-Link-v1.43.apk) and open the APK on an ARM64 Android phone running Android 8 or later.
+1. Download [Radtel Android Link v1.59](Radtel-Android-Link-v1.59.apk) and open the APK on an ARM64 Android phone running Android 8 or later. You can install it over the previous test build.
 2. Enable Bluetooth on the radio, open the app and grant Nearby Devices access. If needed, choose the radio in Settings.
-3. For controls and optional MQTT sharing, open the in-app guides under Settings.
+3. Under Settings → General → Radio model, select your radio and save. For controls and optional MQTT sharing, open the in-app guide under Settings.
 
-Version 1.43 · Build 045
+Version 1.59 · Build 061
 
 ## Screenshots
 
