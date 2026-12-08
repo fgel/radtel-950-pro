@@ -10,6 +10,11 @@ Radtel Android Link is an independent Android companion app by FG Apps for the R
 
 Version 1.43 · Build 045
 
+## Screenshots
+
+- [Live radio display with blue key lighting](live-display.png)
+- [About the app](about-the-app.png)
+
 ## Credits
 
 Thanks to Alex Harvey and the Ferrite contributors. The APK includes Ferrite code for satellite calculations under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/).
