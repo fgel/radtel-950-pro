@@ -8,7 +8,7 @@ Radtel Android Link is an independent Android companion app by FG Apps for radio
 2. Enable Bluetooth on the radio, open the app and grant Nearby Devices access. If needed, choose the radio in Settings.
 3. Under Settings → Radio → Keypad layout, select your radio and save. For controls and optional MQTT sharing, open the in-app guide under Settings.
 
-Version 1.89 · Build 133
+Version v1.89 · Build 133
 
 ## Known limitation
 
