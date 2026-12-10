@@ -4,11 +4,15 @@ Radtel Android Link is an independent Android companion app by FG Apps for radio
 
 ## Install
 
-1. Download [Radtel Android Link v1.88](Radtel-Android-Link-v1.88.apk) and open the APK on an ARM64 Android phone running Android 8 or later.
+1. Download [Radtel Android Link v1.89](https://github.com/fgel/radtel-android-link-test/releases/download/v1.89/Radtel-Android-Link-1.89.apk) and open the APK on an ARM64 Android phone running Android 8 or later.
 2. Enable Bluetooth on the radio, open the app and grant Nearby Devices access. If needed, choose the radio in Settings.
-3. Under Settings → General → Keypad layout, select your radio and save. For controls and optional MQTT sharing, open the in-app guide under Settings.
+3. Under Settings → Radio → Keypad layout, select your radio and save. For controls and optional MQTT sharing, open the in-app guide under Settings.
 
-Version 1.88 · Build 090
+Version 1.89 · Build 133
+
+## Known limitation
+
+Band Scope shows the frequency scale and marker, but the live signal bars are missing over Bluetooth in both Radtel Android Link and Ferrite Console. The bars are visible on the radio itself.
 
 ## Video demo
 
