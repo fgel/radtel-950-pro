@@ -12,7 +12,7 @@ Version v1.89 · Build 133
 
 ## Known limitation
 
-Band Scope shows the frequency scale and marker, but the live signal bars are missing over Bluetooth in both Radtel Android Link and Ferrite Console. The bars are visible on the radio itself.
+Band Scope shows live signal bars over Bluetooth in Radtel Android Link. On the RT-950 Pro, we verified the display with 30 and 60 bars and a 10 ms dwell per bar. Bluetooth display updates may arrive more slowly than the scope sweeps, so the app may miss brief signals or show fewer updates than the radio display. The cause has not been confirmed.
 
 ## Video demo
 
