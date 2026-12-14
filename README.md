@@ -1,6 +1,6 @@
 # Radtel Android Link
 
-![GitHub release downloads](https://img.shields.io/github/downloads/fgel/radtel-950-pro/total)
+![GitHub release downloads](https://img.shields.io/github/downloads/fgel/radtel-android-link-test/total)
 
 Radtel Android Link is an independent Android companion app by FG Apps for radios running compatible Ferrite firmware. The app has keypad layouts for the Radtel RT-950 Pro, Bajeton BJ-9000 and Radioddity Trivox. Bluetooth controls were tested on the RT-950 Pro.
 
@@ -18,7 +18,7 @@ Band Scope shows live signal bars over Bluetooth in Radtel Android Link. On the 
 
 ## Video demo
 
-[Download the video demo (MP4)](https://github.com/fgel/radtel-android-link-test/raw/refs/heads/main/demo.mp4). See three live scan slots, quick actions, model-specific keypads, all six LCD colours, squelch, the three home layouts and satellite tracking. The satellite section shows the path already travelled, the predicted view and how to switch passes.
+[Download the video demo (MP4)](https://github.com/fgel/radtel-android-link-test/raw/refs/heads/main/demo.mp4). See three live scan slots, quick actions, model-specific keypads, all six LCD colours, squelch, the three home layouts and satellite tracking. The satellite section shows the path already travelled, the predicted path and how to switch passes.
 
 ## Screenshots
 
