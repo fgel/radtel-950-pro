@@ -1,12 +1,12 @@
 # Radtel Android Link
 
-![GitHub release downloads](https://img.shields.io/github/downloads/fgel/radtel-android-link-test/total)
+![GitHub release downloads](https://img.shields.io/github/downloads/fgel/radtel-950-pro/total)
 
 Radtel Android Link is an independent Android companion app by FG Apps for radios running compatible Ferrite firmware. The app has keypad layouts for the Radtel RT-950 Pro, Bajeton BJ-9000 and Radioddity Trivox. Bluetooth controls were tested on the RT-950 Pro.
 
 ## Install
 
-1. Download [Radtel Android Link v1.89](https://github.com/fgel/radtel-android-link-test/releases/download/v1.89/Radtel-Android-Link-v1.89.apk) and open the APK on an ARM64 Android phone running Android 8 or later.
+1. Download [Radtel Android Link v1.89](https://github.com/fgel/radtel-950-pro/releases/download/v1.89/Radtel-Android-Link-v1.89.apk) and open the APK on an ARM64 Android phone running Android 8 or later.
 2. Enable Bluetooth on the radio, open the app and grant Nearby Devices access. If needed, choose the radio in Settings.
 3. Under Settings → Radio → Keypad layout, select your radio and save. For controls and optional MQTT sharing, open the in-app guide under Settings.
 
@@ -18,7 +18,7 @@ Band Scope shows live signal bars over Bluetooth in Radtel Android Link. On the 
 
 ## Video demo
 
-[Download the video demo (MP4)](https://github.com/fgel/radtel-android-link-test/raw/refs/heads/main/demo.mp4). See three live scan slots, quick actions, model-specific keypads, all six LCD colours, squelch, the three home layouts and satellite tracking. The satellite section shows the path already travelled, the predicted path and how to switch passes.
+[Download the video demo (MP4)](https://github.com/fgel/radtel-950-pro/raw/refs/heads/main/demo.mp4). See three live scan slots, quick actions, model-specific keypads, all six LCD colours, squelch, the three home layouts and satellite tracking. The satellite section shows the path already travelled, the predicted path and how to switch passes.
 
 ## Screenshots
 
