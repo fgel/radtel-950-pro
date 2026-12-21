@@ -6,11 +6,13 @@ Radtel Android Link is an independent Android companion app by FG Apps for radio
 
 ## Install
 
-1. Download [Radtel Android Link v1.91.5](https://github.com/fgel/radtel-950-pro/releases/download/v1.91.5/Radtel-Android-Link-v1.91.5.apk) and open the APK on an ARM64 Android phone running Android 8 or later.
+1. Download [Radtel Android Link v1.91.6](https://github.com/fgel/radtel-950-pro/releases/download/v1.91.6/Radtel-Android-Link-v1.91.6.apk) and open the APK on an ARM64 Android phone running Android 8 or later.
 2. Enable Bluetooth on the radio, open the app and grant Bluetooth access. Android 12 and later asks for Nearby Devices access. Android 8–11 asks for location permission to scan for Bluetooth devices. If needed, choose the radio under Settings → Connection.
 3. Under Settings → Radio → Keypad layout, select your radio and save. For controls and optional MQTT sharing, open the in-app guide under Settings.
 
-Version v1.91.5 · Build 154
+Version v1.91.6 · Build 155
+
+The app checks GitHub when opened, at most once per day. In **Settings → Help and information → About the app**, turn off **Check for updates automatically** or select **Check for updates** at any time. You choose when to install an available update.
 
 ## Radtel Wi-Fi Bridge for Windows
 
@@ -20,7 +22,7 @@ Use Radtel Android Link from another room by leaving a Bluetooth-capable Windows
 
 **Using Ferrite Console with the bridge:** Ferrite Console can show **Connected** over Bluetooth while the bridge is active. In testing, connecting Console this way interrupted the bridge. To use both at the same time, connect Ferrite Console through the radio’s **USB programming cable** and leave Bluetooth to the Windows bridge.
 
-Both downloads are under **Assets** in the [v1.91.5 release](https://github.com/fgel/radtel-950-pro/releases/tag/v1.91.5). If you want to use the bridge, download the optional [Windows Wi-Fi bridge](https://github.com/fgel/radtel-950-pro/releases/download/v1.91.5/Radtel-Wi-Fi-Bridge-Windows-x64.exe).
+Both downloads are under **Assets** in the [v1.91.6 release](https://github.com/fgel/radtel-950-pro/releases/tag/v1.91.6). If you want to use the bridge, download the optional [Windows Wi-Fi bridge](https://github.com/fgel/radtel-950-pro/releases/download/v1.91.6/Radtel-Wi-Fi-Bridge-Windows-x64.exe).
 
 1. On Windows, select your radio and start the bridge. Select **Show pairing QR code**.
 2. On Android, open **Settings → Connection → Wi-Fi bridge**, tap **Scan QR code** and point your camera at the Windows QR code. Check the filled-in values and tap **Connect**.
