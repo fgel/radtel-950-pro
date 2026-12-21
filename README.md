@@ -22,7 +22,7 @@ Band Scope shows live signal bars over Bluetooth in Radtel Android Link. On the 
 
 ## Video demo
 
-[Download the video demo (MP4)](https://github.com/fgel/radtel-950-pro/raw/refs/heads/main/demo.mp4). See three live scan slots, quick actions, model-specific keypads, all six LCD colours, squelch, the three home layouts and satellite tracking. The satellite section shows the path already travelled, the predicted path and how to switch passes.
+[Download the video demo (MP4)](https://github.com/fgel/radtel-950-pro/raw/refs/heads/main/demo.mp4). Recorded with Radtel Android Link v1.91.2 and Ferrite 0.9.17. See the live A/B/C display, scan hits, VFO tuning at 1 kHz and 10 kHz, the step arrows, modulation and direct access to HF. The demo also shows HF band selection, the optional PTT setting and the firmware version in About the app.
 
 ## Screenshots
 
