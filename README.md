@@ -6,11 +6,11 @@ Radtel Android Link is an independent Android companion app by FG Apps for radio
 
 ## Install
 
-1. Download [Radtel Android Link v1.91.3](https://github.com/fgel/radtel-950-pro/releases/download/v1.91.3/Radtel-Android-Link-v1.91.3.apk) and open the APK on an ARM64 Android phone running Android 8 or later.
+1. Download [Radtel Android Link v1.91.4](https://github.com/fgel/radtel-950-pro/releases/download/v1.91.4/Radtel-Android-Link-v1.91.4.apk) and open the APK on an ARM64 Android phone running Android 8 or later.
 2. Enable Bluetooth on the radio, open the app and grant Bluetooth access. Android 12 and later asks for Nearby Devices access. Android 8–11 asks for location permission to scan for Bluetooth devices. If needed, choose the radio under Settings → Connection.
 3. Under Settings → Radio → Keypad layout, select your radio and save. For controls and optional MQTT sharing, open the in-app guide under Settings.
 
-Version v1.91.3 · Build 152
+Version v1.91.4 · Build 153
 
 ## Radtel Wi-Fi Bridge for Windows
 
@@ -18,10 +18,10 @@ The Wi-Fi bridge is optional. Radtel Android Link works directly over Bluetooth 
 
 Use Radtel Android Link from another room by leaving a Bluetooth-capable Windows PC near the radio. Your Android phone uses home Wi-Fi to reach the PC. The PC uses Bluetooth to reach the radio and can join the same router over Wi-Fi or Ethernet.
 
-Download the Windows bridge and Android v1.91.3 from the [Wi-Fi bridge release](https://github.com/fgel/radtel-950-pro/releases/tag/v1.91.3).
+Download the Windows bridge and Android v1.91.4 from the [Wi-Fi bridge release](https://github.com/fgel/radtel-950-pro/releases/tag/v1.91.4).
 
-1. On Windows, select your radio and start the bridge. The app shows the PC address and the full bridge code.
-2. On Android, open **Settings → Connection → Wi-Fi bridge**, enter the values shown on the PC and tap **Connect**.
+1. On Windows, select your radio and start the bridge. Select **Show pairing QR code**.
+2. On Android, open **Settings → Connection → Wi-Fi bridge**, tap **Scan QR code** and point your camera at the Windows QR code. Check the filled-in values and tap **Connect**.
 3. If the bridge is unavailable or drops, Android automatically tries its direct Bluetooth connection. Keep the phone within Bluetooth range of the radio for that connection. Select **Wi-Fi bridge** again to return to the bridge.
 
 The startup display shows the active connection under the Ferrite firmware version.
