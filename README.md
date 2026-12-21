@@ -7,14 +7,14 @@ Radtel Android Link is an independent Android companion app by FG Apps for radio
 ## Install
 
 1. Download [Radtel Android Link v1.91.2](https://github.com/fgel/radtel-950-pro/releases/download/v1.91.2/Radtel-Android-Link-v1.91.2.apk) and open the APK on an ARM64 Android phone running Android 8 or later.
-2. Enable Bluetooth on the radio, open the app and grant Nearby Devices access. If needed, choose the radio in Settings.
+2. Enable Bluetooth on the radio, open the app and grant Bluetooth access. Android 12 and later asks for Nearby Devices access. Android 8–11 asks for location permission to scan for Bluetooth devices. If needed, choose the radio under Settings → Connection.
 3. Under Settings → Radio → Keypad layout, select your radio and save. For controls and optional MQTT sharing, open the in-app guide under Settings.
 
 Version v1.91.2 · Build 151
 
 ## Optional push-to-talk (PTT)
 
-On-screen PTT is off by default. If you only listen or scan, leave it off. To add the button, open **Settings**, select **Enable on-screen PTT** and tap **Save**. Connect to your radio, then press and hold **PTT** to transmit and release it to stop. See the [v1.91.2 release notes](https://github.com/fgel/radtel-950-pro/releases/tag/v1.91.2) for details.
+On-screen PTT is off by default. If you only listen or scan, leave it off. To add the button, open **Settings → Connection**, select **Enable on-screen PTT** and tap **Save**. Connect to your radio, then press and hold **PTT** to transmit and release it to stop. See the [v1.91.2 release notes](https://github.com/fgel/radtel-950-pro/releases/tag/v1.91.2) for details.
 
 ## Known limitation
 
@@ -31,6 +31,8 @@ Band Scope shows live signal bars over Bluetooth in Radtel Android Link. On the 
 
 ## Credits
 
-Thanks to Alex Harvey and the Ferrite contributors. The APK includes Ferrite code for satellite calculations under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/).
+Thanks to Alex Harvey and the Ferrite contributors. The APK includes Ferrite code for satellite calculations under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0).
 
 Required Notice: Copyright 2026 Alex Harvey (https://ferritefw.dev)
+
+Optional MQTT sharing uses [Eclipse Paho MQTT Java 1.2.5](https://github.com/eclipse-paho/paho.mqtt.java/tree/v1.2.5). See the upstream [license](https://github.com/eclipse-paho/paho.mqtt.java/blob/v1.2.5/LICENSE) and [notices](https://github.com/eclipse-paho/paho.mqtt.java/blob/v1.2.5/NOTICE).
