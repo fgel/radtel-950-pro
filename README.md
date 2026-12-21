@@ -20,7 +20,7 @@ Use Radtel Android Link from another room by leaving a Bluetooth-capable Windows
 
 **Using Ferrite Console with the bridge:** Ferrite Console can show **Connected** over Bluetooth while the bridge is active. In testing, connecting Console this way interrupted the bridge. To use both at the same time, connect Ferrite Console through the radio’s **USB programming cable** and leave Bluetooth to the Windows bridge.
 
-Use the [Windows Wi-Fi bridge from the v1.91.4 release](https://github.com/fgel/radtel-950-pro/releases/download/v1.91.4/Radtel-Wi-Fi-Bridge-Windows-x64.exe) with the latest Android app linked above.
+Both downloads are under **Assets** in the [v1.91.5 release](https://github.com/fgel/radtel-950-pro/releases/tag/v1.91.5). If you want to use the bridge, download the optional [Windows Wi-Fi bridge](https://github.com/fgel/radtel-950-pro/releases/download/v1.91.5/Radtel-Wi-Fi-Bridge-Windows-x64.exe).
 
 1. On Windows, select your radio and start the bridge. Select **Show pairing QR code**.
 2. On Android, open **Settings → Connection → Wi-Fi bridge**, tap **Scan QR code** and point your camera at the Windows QR code. Check the filled-in values and tap **Connect**.
