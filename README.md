@@ -18,6 +18,8 @@ The Wi-Fi bridge is optional. Radtel Android Link works directly over Bluetooth 
 
 Use Radtel Android Link from another room by leaving a Bluetooth-capable Windows PC near the radio. Your Android phone uses home Wi-Fi to reach the PC. The PC uses Bluetooth to reach the radio and can join the same router over Wi-Fi or Ethernet. **Ferrite Console is not required.**
 
+**Before connecting:** If Ferrite Console is connected to the radio over Bluetooth, disconnect that Bluetooth connection first. The Windows bridge connects to the radio over Bluetooth when you tap **Connect** in the Android app. While the bridge is connected, use the radio’s **USB programming cable** if you also want to use Ferrite Console.
+
 Download the Windows bridge and Android v1.91.4 from the [Wi-Fi bridge release](https://github.com/fgel/radtel-950-pro/releases/tag/v1.91.4).
 
 1. On Windows, select your radio and start the bridge. Select **Show pairing QR code**.
