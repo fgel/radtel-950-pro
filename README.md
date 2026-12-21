@@ -14,7 +14,7 @@ Version v1.91.2 · Build 151
 
 ## Optional push-to-talk (PTT)
 
-On-screen PTT is off by default. If you only listen or scan, leave it off. To add the button, open **Settings**, select **Enable on-screen PTT** and tap **Save**. Connect to your radio, then press and hold **PTT** to transmit and release it to stop. See the [v1.90 release notes](https://github.com/fgel/radtel-950-pro/releases/tag/v1.90) for details.
+On-screen PTT is off by default. If you only listen or scan, leave it off. To add the button, open **Settings**, select **Enable on-screen PTT** and tap **Save**. Connect to your radio, then press and hold **PTT** to transmit and release it to stop. See the [v1.91.2 release notes](https://github.com/fgel/radtel-950-pro/releases/tag/v1.91.2) for details.
 
 ## Known limitation
 
