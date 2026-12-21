@@ -16,7 +16,7 @@ Version v1.91.4 · Build 153
 
 The Wi-Fi bridge is optional. Radtel Android Link works directly over Bluetooth without installing the Windows program. Use the bridge only if you want to operate the radio from farther away over your home Wi-Fi.
 
-Use Radtel Android Link from another room by leaving a Bluetooth-capable Windows PC near the radio. Your Android phone uses home Wi-Fi to reach the PC. The PC uses Bluetooth to reach the radio and can join the same router over Wi-Fi or Ethernet.
+Use Radtel Android Link from another room by leaving a Bluetooth-capable Windows PC near the radio. Your Android phone uses home Wi-Fi to reach the PC. The PC uses Bluetooth to reach the radio and can join the same router over Wi-Fi or Ethernet. **Ferrite Console is not required.**
 
 Download the Windows bridge and Android v1.91.4 from the [Wi-Fi bridge release](https://github.com/fgel/radtel-950-pro/releases/tag/v1.91.4).
 
